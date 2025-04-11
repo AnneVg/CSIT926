@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <title id="head-title">report.html</title>
+      <link href="assets/style.css" rel="stylesheet" type="text/css"/>
+  </head>
+  <body>
+    <h1 id="title">report.html</h1>
+    <p>Report generated on 09-Apr-2025 at 10:31:23 by <a href="https://pypi.python.org/pypi/pytest-html">pytest-html</a>
+        v4.1.1</p>
+    <div id="environment-header">
+      <h2>Environment</h2>
+    </div>
+    <table id="environment"></table>
+    <!-- TEMPLATES -->
+      <template id="template_environment_row">
+      <tr>
+        <td></td>
+        <td></td>
+      </tr>
+    </template>
+    <template id="template_results-table__body--empty">
+      <tbody class="results-table-row">
+        <tr id="not-found-message">
+          <td colspan="4">No results found. Check the filters.</th>
+        </tr>
+    </template>
+    <template id="template_results-table__tbody">
+      <tbody class="results-table-row">
+        <tr class="collapsible">
+        </tr>
+        <tr class="extras-row">
+          <td class="extra" colspan="4">
+            <div class="extraHTML"></div>
+            <div class="media">
+              <div class="media-container">
+                  <div class="media-container__nav--left"><</div>
+                  <div class="media-container__viewport">
+                    <img src="" />
+                    <video controls>
+                      <source src="" type="video/mp4">
+                    </video>
+                  </div>
+                  <div class="media-container__nav--right">></div>
+                </div>
+                <div class="media__name"></div>
+                <div class="media__counter"></div>
+            </div>
+            <div class="logwrapper">
+              <div class="logexpander"></div>
+              <div class="log"></div>
+            </div>
+          </td>
+        </tr>
+      </tbody>
+    </template>
+    <!-- END TEMPLATES -->
+    <div class="summary">
+      <div class="summary__data">
+        <h2>Summary</h2>
+        <div class="additional-summary prefix">
+        </div>
+        <p class="run-count">43 tests took 450 ms.</p>
+        <p class="filter">(Un)check the boxes to filter the results.</p>
+        <div class="summary__reload">
+          <div class="summary__reload__button hidden" onclick="location.reload()">
+            <div>There are still tests running. <br />Reload this page to get the latest results!</div>
+          </div>
+        </div>
+        <div class="summary__spacer"></div>
+        <div class="controls">
+          <div class="filters">
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="failed" />
+            <span class="failed">12 Failed,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="passed" />
+            <span class="passed">31 Passed,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="skipped" disabled/>
+            <span class="skipped">0 Skipped,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="xfailed" disabled/>
+            <span class="xfailed">0 Expected failures,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="xpassed" disabled/>
+            <span class="xpassed">0 Unexpected passes,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="error" disabled/>
+            <span class="error">0 Errors,</span>
+            <input checked="true" class="filter" name="filter_checkbox" type="checkbox" data-test-result="rerun" disabled/>
+            <span class="rerun">0 Reruns</span>
+          </div>
+          <div class="collapse">
+            <button id="show_all_details">Show all details</button>&nbsp;/&nbsp;<button id="hide_all_details">Hide all details</button>
+          </div>
+        </div>
+      </div>
+      <div class="additional-summary summary">
+      </div>
+      <div class="additional-summary postfix">
+      </div>
+    </div>
+    <table id="results-table">
+      <thead id="results-table-head">
+        <tr>
+          <th class="sortable" data-column-type="result">Result</th>
+          <th class="sortable" data-column-type="testId">Test</th>
+          <th class="sortable" data-column-type="duration">Duration</th>
+          <th>Links</th>
+        </tr>
+      </thead>
+    </table>
+  </body>
+  <footer>
+    <div id="data-container" data-jsonblob="{&#34;environment&#34;: {&#34;Python&#34;: &#34;3.10.16&#34;, &#34;Platform&#34;: &#34;macOS-14.4.1-arm64-arm-64bit&#34;, &#34;Packages&#34;: {&#34;pytest&#34;: &#34;8.3.5&#34;, &#34;pluggy&#34;: &#34;1.5.0&#34;}, &#34;Plugins&#34;: {&#34;html&#34;: &#34;4.1.1&#34;, &#34;metadata&#34;: &#34;3.1.1&#34;, &#34;xvfb&#34;: &#34;3.1.1&#34;, &#34;rerunfailures&#34;: &#34;15.0&#34;, &#34;timeout&#34;: &#34;2.3.1&#34;, &#34;cov&#34;: &#34;6.1.1&#34;, &#34;xdist&#34;: &#34;3.6.1&#34;}, &#34;JAVA_HOME&#34;: &#34;/Users/anne/.sdkman/candidates/java/current&#34;}, &#34;tests&#34;: {&#34;generated_tests/test_lines.py::test_line2d_init&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_line2d_init&#34;, &#34;duration&#34;: &#34;1 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_line2d_init&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;1 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_line2d_setters_getters&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_line2d_setters_getters&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_line2d_setters_getters&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_set_data&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_set_data&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_set_data&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_data&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_data&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_data&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_set_get_styles&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_set_get_styles&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_set_get_styles&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[--0-None]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[--0-None]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[--0-None]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[solid-0-None]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[solid-0-None]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[solid-0-None]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[None-0-None]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[None-0-None]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[None-0-None]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[-0-None]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[-0-None]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[-0-None]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;style = &amp;#x27;&amp;#x27;, expected_offset = 0, expected_dashes = None, monkeypatch = &amp;lt;_pytest.monkeypatch.MonkeyPatch object at 0x1095e0ac0&amp;gt;\n\n    @pytest.mark.parametrize(\n        &amp;quot;style, expected_offset, expected_dashes&amp;quot;,\n        [\n            (&amp;#x27;-&amp;#x27;, 0, None),\n            (&amp;#x27;solid&amp;#x27;, 0, None),\n            (&amp;#x27;None&amp;#x27;, 0, None),\n            (&amp;#x27;&amp;#x27;, 0, None),\n            (&amp;#x27; &amp;#x27;, 0, None),\n            (&amp;#x27;--&amp;#x27;, 0, (6.0, 6.0)),  # Default values from rcParams might differ\n            (&amp;#x27;dashed&amp;#x27;, 0, (6.0, 6.0)),\n            (&amp;#x27;:&amp;#x27;, 0, (1.0, 3.0)),\n            (&amp;#x27;dotted&amp;#x27;, 0, (1.0, 3.0)),\n            (&amp;#x27;-.&amp;#x27;, 0, (8.0, 6.0, 1.0, 6.0)),\n            (&amp;#x27;dashdot&amp;#x27;, 0, (8.0, 6.0, 1.0, 6.0)),\n            ((0, (5, 5)), 0, (5, 5)),\n            ((5, (10, 3)), 5, (10, 3)),\n            ((15, (10, 3)), 2, (10, 3)), # Offset wraps around\n        ]\n    )\n    def test_get_dash_pattern(style, expected_offset, expected_dashes, monkeypatch):\n        # Mock rcParams to ensure consistent test results\n        if style in [&amp;#x27;--&amp;#x27;, &amp;#x27;dashed&amp;#x27;]:\n            monkeypatch.setitem(mpl.rcParams, &amp;#x27;lines.dashed_pattern&amp;#x27;, (6.0, 6.0))\n        if style in [&amp;#x27;:&amp;#x27;, &amp;#x27;dotted&amp;#x27;]:\n            monkeypatch.setitem(mpl.rcParams, &amp;#x27;lines.dotted_pattern&amp;#x27;, (1.0, 3.0))\n        if style in [&amp;#x27;-.&amp;#x27;, &amp;#x27;dashdot&amp;#x27;]:\n            monkeypatch.setitem(mpl.rcParams, &amp;#x27;lines.dashdot_pattern&amp;#x27;, (8.0, 6.0, 1.0, 6.0))\n    \n&amp;gt;       offset, dashes = _get_dash_pattern(style)\n\ngenerated_tests/test_lines.py:149: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nstyle = &amp;#x27;&amp;#x27;\n\n    def _get_dash_pattern(style):\n        &amp;quot;&amp;quot;&amp;quot;Convert linestyle to dash pattern.&amp;quot;&amp;quot;&amp;quot;\n        # go from short hand -&amp;gt; full strings\n        if isinstance(style, str):\n            style = ls_mapper.get(style, style)\n        # un-dashed styles\n        if style in [&amp;#x27;solid&amp;#x27;, &amp;#x27;None&amp;#x27;]:\n            offset = 0\n            dashes = None\n        # dashed styles\n        elif style in [&amp;#x27;dashed&amp;#x27;, &amp;#x27;dashdot&amp;#x27;, &amp;#x27;dotted&amp;#x27;]:\n            offset = 0\n            dashes = tuple(mpl.rcParams[f&amp;#x27;lines.{style}_pattern&amp;#x27;])\n        #\n        elif isinstance(style, tuple):\n            offset, dashes = style\n            if offset is None:\n                raise ValueError(f&amp;#x27;Unrecognized linestyle: {style!r}&amp;#x27;)\n        else:\n&amp;gt;           raise ValueError(f&amp;#x27;Unrecognized linestyle: {style!r}&amp;#x27;)\nE           ValueError: Unrecognized linestyle: &amp;#x27;&amp;#x27;\n\nlib/matplotlib/lines.py:52: ValueError\n&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[ -0-None]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[ -0-None]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[ -0-None]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;style = &amp;#x27; &amp;#x27;, expected_offset = 0, expected_dashes = None, monkeypatch = &amp;lt;_pytest.monkeypatch.MonkeyPatch object at 0x109341ab0&amp;gt;\n\n    @pytest.mark.parametrize(\n        &amp;quot;style, expected_offset, expected_dashes&amp;quot;,\n        [\n            (&amp;#x27;-&amp;#x27;, 0, None),\n            (&amp;#x27;solid&amp;#x27;, 0, None),\n            (&amp;#x27;None&amp;#x27;, 0, None),\n            (&amp;#x27;&amp;#x27;, 0, None),\n            (&amp;#x27; &amp;#x27;, 0, None),\n            (&amp;#x27;--&amp;#x27;, 0, (6.0, 6.0)),  # Default values from rcParams might differ\n            (&amp;#x27;dashed&amp;#x27;, 0, (6.0, 6.0)),\n            (&amp;#x27;:&amp;#x27;, 0, (1.0, 3.0)),\n            (&amp;#x27;dotted&amp;#x27;, 0, (1.0, 3.0)),\n            (&amp;#x27;-.&amp;#x27;, 0, (8.0, 6.0, 1.0, 6.0)),\n            (&amp;#x27;dashdot&amp;#x27;, 0, (8.0, 6.0, 1.0, 6.0)),\n            ((0, (5, 5)), 0, (5, 5)),\n            ((5, (10, 3)), 5, (10, 3)),\n            ((15, (10, 3)), 2, (10, 3)), # Offset wraps around\n        ]\n    )\n    def test_get_dash_pattern(style, expected_offset, expected_dashes, monkeypatch):\n        # Mock rcParams to ensure consistent test results\n        if style in [&amp;#x27;--&amp;#x27;, &amp;#x27;dashed&amp;#x27;]:\n            monkeypatch.setitem(mpl.rcParams, &amp;#x27;lines.dashed_pattern&amp;#x27;, (6.0, 6.0))\n        if style in [&amp;#x27;:&amp;#x27;, &amp;#x27;dotted&amp;#x27;]:\n            monkeypatch.setitem(mpl.rcParams, &amp;#x27;lines.dotted_pattern&amp;#x27;, (1.0, 3.0))\n        if style in [&amp;#x27;-.&amp;#x27;, &amp;#x27;dashdot&amp;#x27;]:\n            monkeypatch.setitem(mpl.rcParams, &amp;#x27;lines.dashdot_pattern&amp;#x27;, (8.0, 6.0, 1.0, 6.0))\n    \n&amp;gt;       offset, dashes = _get_dash_pattern(style)\n\ngenerated_tests/test_lines.py:149: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nstyle = &amp;#x27; &amp;#x27;\n\n    def _get_dash_pattern(style):\n        &amp;quot;&amp;quot;&amp;quot;Convert linestyle to dash pattern.&amp;quot;&amp;quot;&amp;quot;\n        # go from short hand -&amp;gt; full strings\n        if isinstance(style, str):\n            style = ls_mapper.get(style, style)\n        # un-dashed styles\n        if style in [&amp;#x27;solid&amp;#x27;, &amp;#x27;None&amp;#x27;]:\n            offset = 0\n            dashes = None\n        # dashed styles\n        elif style in [&amp;#x27;dashed&amp;#x27;, &amp;#x27;dashdot&amp;#x27;, &amp;#x27;dotted&amp;#x27;]:\n            offset = 0\n            dashes = tuple(mpl.rcParams[f&amp;#x27;lines.{style}_pattern&amp;#x27;])\n        #\n        elif isinstance(style, tuple):\n            offset, dashes = style\n            if offset is None:\n                raise ValueError(f&amp;#x27;Unrecognized linestyle: {style!r}&amp;#x27;)\n        else:\n&amp;gt;           raise ValueError(f&amp;#x27;Unrecognized linestyle: {style!r}&amp;#x27;)\nE           ValueError: Unrecognized linestyle: &amp;#x27; &amp;#x27;\n\nlib/matplotlib/lines.py:52: ValueError\n&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[---0-expected_dashes5]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[---0-expected_dashes5]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[---0-expected_dashes5]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[dashed-0-expected_dashes6]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[dashed-0-expected_dashes6]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[dashed-0-expected_dashes6]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[:-0-expected_dashes7]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[:-0-expected_dashes7]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[:-0-expected_dashes7]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[dotted-0-expected_dashes8]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[dotted-0-expected_dashes8]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[dotted-0-expected_dashes8]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[-.-0-expected_dashes9]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[-.-0-expected_dashes9]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[-.-0-expected_dashes9]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[dashdot-0-expected_dashes10]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[dashdot-0-expected_dashes10]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[dashdot-0-expected_dashes10]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[style11-0-expected_dashes11]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[style11-0-expected_dashes11]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[style11-0-expected_dashes11]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[style12-5-expected_dashes12]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[style12-5-expected_dashes12]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[style12-5-expected_dashes12]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern[style13-2-expected_dashes13]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern[style13-2-expected_dashes13]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern[style13-2-expected_dashes13]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_get_dash_pattern_invalid&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_get_dash_pattern_invalid&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_get_dash_pattern_invalid&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_scale_dashes[0-None-2-True-0-None]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_scale_dashes[0-None-2-True-0-None]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_scale_dashes[0-None-2-True-0-None]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_scale_dashes[0-dashes1-2-True-0-expected_dashes1]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_scale_dashes[0-dashes1-2-True-0-expected_dashes1]&#34;, &#34;duration&#34;: &#34;1 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_scale_dashes[0-dashes1-2-True-0-expected_dashes1]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;1 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;offset = 0, dashes = (5, 5), lw = 2, scale = True, expected_offset = 0, expected_dashes = (10, 10)\nmonkeypatch = &amp;lt;_pytest.monkeypatch.MonkeyPatch object at 0x1088b60b0&amp;gt;\n\n    @pytest.mark.parametrize(\n        &amp;quot;offset, dashes, lw, scale, expected_offset, expected_dashes&amp;quot;,\n        [\n            (0, None, 2, True, 0, None),\n            (0, (5, 5), 2, True, 0, (10, 10)),\n            (5, (10, 3), 3, True, 15, (30, 9)),\n            (0, (5, 5), 2, False, 0, (5, 5)), # Test scaling disabled\n        ]\n    )\n    def test_scale_dashes(offset, dashes, lw, scale, expected_offset, expected_dashes, monkeypatch):\n        monkeypatch.setitem(mpl.rcParams, &amp;#x27;lines.scale_dashes&amp;#x27;, scale)\n        scaled_offset, scaled_dashes = _scale_dashes(offset, dashes, lw)\n        assert scaled_offset == expected_offset\n&amp;gt;       assert scaled_dashes == expected_dashes\nE       assert [10, 10] == (10, 10)\nE         \nE         Use -v to get more diff\n\ngenerated_tests/test_lines.py:174: AssertionError\n&#34;}], &#34;generated_tests/test_lines.py::test_scale_dashes[5-dashes2-3-True-15-expected_dashes2]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_scale_dashes[5-dashes2-3-True-15-expected_dashes2]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_scale_dashes[5-dashes2-3-True-15-expected_dashes2]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;offset = 5, dashes = (10, 3), lw = 3, scale = True, expected_offset = 15, expected_dashes = (30, 9)\nmonkeypatch = &amp;lt;_pytest.monkeypatch.MonkeyPatch object at 0x10a2b6bc0&amp;gt;\n\n    @pytest.mark.parametrize(\n        &amp;quot;offset, dashes, lw, scale, expected_offset, expected_dashes&amp;quot;,\n        [\n            (0, None, 2, True, 0, None),\n            (0, (5, 5), 2, True, 0, (10, 10)),\n            (5, (10, 3), 3, True, 15, (30, 9)),\n            (0, (5, 5), 2, False, 0, (5, 5)), # Test scaling disabled\n        ]\n    )\n    def test_scale_dashes(offset, dashes, lw, scale, expected_offset, expected_dashes, monkeypatch):\n        monkeypatch.setitem(mpl.rcParams, &amp;#x27;lines.scale_dashes&amp;#x27;, scale)\n        scaled_offset, scaled_dashes = _scale_dashes(offset, dashes, lw)\n        assert scaled_offset == expected_offset\n&amp;gt;       assert scaled_dashes == expected_dashes\nE       assert [30, 9] == (30, 9)\nE         \nE         Use -v to get more diff\n\ngenerated_tests/test_lines.py:174: AssertionError\n&#34;}], &#34;generated_tests/test_lines.py::test_scale_dashes[0-dashes3-2-False-0-expected_dashes3]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_scale_dashes[0-dashes3-2-False-0-expected_dashes3]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_scale_dashes[0-dashes3-2-False-0-expected_dashes3]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_set_dashes&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_set_dashes&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_set_dashes&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_is_dashed&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_is_dashed&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_is_dashed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_marker_styles&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_marker_styles&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_marker_styles&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;def test_marker_styles():\n        line = Line2D([0], [0], marker=&amp;#x27;o&amp;#x27;, fillstyle=&amp;#x27;top&amp;#x27;)\n        assert isinstance(line._marker, MarkerStyle)\n        assert line.get_marker() == &amp;#x27;o&amp;#x27;\n        assert line.get_fillstyle() == &amp;#x27;top&amp;#x27;\n    \n        line.set_marker(&amp;#x27;s&amp;#x27;)\n        assert line.get_marker() == &amp;#x27;s&amp;#x27;\n    \n        line.set_fillstyle(&amp;#x27;full&amp;#x27;)\n        assert line.get_fillstyle() == &amp;#x27;full&amp;#x27;\n    \n        # Test setting marker with MarkerStyle instance\n        ms = MarkerStyle(&amp;#x27;^&amp;#x27;, &amp;#x27;bottom&amp;#x27;)\n        line.set_marker(ms)\n        assert line.get_marker() == &amp;#x27;^&amp;#x27;\n        assert line.get_fillstyle() == &amp;#x27;bottom&amp;#x27;\n&amp;gt;       assert line._marker is ms # Should keep the instance\nE       assert &amp;lt;matplotlib.markers.MarkerStyle object at 0x1088b6b00&amp;gt; is &amp;lt;matplotlib.markers.MarkerStyle object at 0x1088b64d0&amp;gt;\nE        +  where &amp;lt;matplotlib.markers.MarkerStyle object at 0x1088b6b00&amp;gt; = &amp;lt;matplotlib.lines.Line2D object at 0x1088b6e00&amp;gt;._marker\n\ngenerated_tests/test_lines.py:226: AssertionError\n&#34;}], &#34;generated_tests/test_lines.py::test_marker_colors&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_marker_colors&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_marker_colors&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_mark_every_path[None-x_in0-expected_x_out0]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_mark_every_path[None-x_in0-expected_x_out0]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_mark_every_path[None-x_in0-expected_x_out0]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;markevery = None, x_in = [0, 1, 2, 3, 4], expected_x_out = [0, 1, 2, 3, 4], mock_ax = &amp;lt;generated_tests.test_lines.MockAxes object at 0x1058c4790&amp;gt;\n\n    @pytest.mark.parametrize(\n        &amp;quot;markevery, x_in, expected_x_out&amp;quot;,\n        [\n            (None, [0, 1, 2, 3, 4], [0, 1, 2, 3, 4]), # None -&amp;gt; plot all\n            (2, [0, 1, 2, 3, 4], [0, 2, 4]),         # Every 2nd, starting at 0\n            ((1, 2), [0, 1, 2, 3, 4], [1, 3]),       # Every 2nd, starting at 1\n            (slice(1, 4, 2), [0, 1, 2, 3, 4], [1, 3]), # Slice notation\n            ([0, 3, 4], [0, 1, 2, 3, 4], [0, 3, 4]), # List of indices\n            ([True, False, False, True, True], [0, 1, 2, 3, 4], [0, 3, 4]), # Boolean mask\n            # Float cases require mock_ax\n            (0.25, np.linspace(0, 10, 11), [0., 2., 5., 8., 10.]), # Approx every 0.25 * diagonal\n            ((0.1, 0.3), np.linspace(0, 10, 11), [1., 4., 7., 10.]), # Start offset 0.1, step 0.3\n        ]\n    )\n    def test_mark_every_path(markevery, x_in, expected_x_out, mock_ax):\n        y_in = np.zeros_like(x_in)\n        verts = np.column_stack([x_in, y_in])\n        path = Path(verts)\n        affine = IdentityTransform() # Simple transform for testing\n    \n        # Use mock_ax only if needed (float cases)\n        ax = mock_ax if isinstance(markevery, (float, tuple)) and isinstance(markevery[0] if isinstance(markevery, tuple) else markevery, float) else None\n    \n        # Handle cases where ax is required but not provided (should raise error)\n        if isinstance(markevery, (float, tuple)) and isinstance(markevery[0] if isinstance(markevery, tuple) else markevery, float) and ax is None:\n             with pytest.raises(ValueError, match=&amp;quot;markevery is specified relative to the Axes size&amp;quot;):\n                 _mark_every_path(markevery, path, affine, ax)\n             return # Skip rest of test for this case\n    \n&amp;gt;       result_path = _mark_every_path(markevery, path, affine, ax)\n\ngenerated_tests/test_lines.py:311: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nmarkevery = None, tpath = Path(array([[0., 0.],\n       [1., 0.],\n       [2., 0.],\n       [3., 0.],\n       [4., 0.]]), None)\naffine = &amp;lt;matplotlib.transforms.IdentityTransform object at 0x1058b1600&amp;gt;, ax = None\n\n    def _mark_every_path(markevery, tpath, affine, ax):\n        &amp;quot;&amp;quot;&amp;quot;\n        Helper function that sorts out how to deal the input\n        `markevery` and returns the points where markers should be drawn.\n    \n        Takes in the `markevery` value and the line path and returns the\n        sub-sampled path.\n        &amp;quot;&amp;quot;&amp;quot;\n        # pull out the two bits of data we want from the path\n        codes, verts = tpath.codes, tpath.vertices\n    \n        def _slice_or_none(in_v, slc):\n            &amp;quot;&amp;quot;&amp;quot;Helper function to cope with `codes` being an ndarray or `None`.&amp;quot;&amp;quot;&amp;quot;\n            if in_v is None:\n                return None\n            return in_v[slc]\n    \n        # if just an int, assume starting at 0 and make a tuple\n        if isinstance(markevery, Integral):\n            markevery = (0, markevery)\n        # if just a float, assume starting at 0.0 and make a tuple\n        elif isinstance(markevery, Real):\n            markevery = (0.0, markevery)\n    \n        if isinstance(markevery, tuple):\n            if len(markevery) != 2:\n                raise ValueError(&amp;#x27;`markevery` is a tuple but its len is not 2; &amp;#x27;\n                                 f&amp;#x27;markevery={markevery}&amp;#x27;)\n            start, step = markevery\n            # if step is an int, old behavior\n            if isinstance(step, Integral):\n                # tuple of 2 int is for backwards compatibility,\n                if not isinstance(start, Integral):\n                    raise ValueError(\n                        &amp;#x27;`markevery` is a tuple with len 2 and second element is &amp;#x27;\n                        &amp;#x27;an int, but the first element is not an int; &amp;#x27;\n                        f&amp;#x27;markevery={markevery}&amp;#x27;)\n                # just return, we are done here\n    \n                return Path(verts[slice(start, None, step)],\n                            _slice_or_none(codes, slice(start, None, step)))\n    \n            elif isinstance(step, Real):\n                if not isinstance(start, Real):\n                    raise ValueError(\n                        &amp;#x27;`markevery` is a tuple with len 2 and second element is &amp;#x27;\n                        &amp;#x27;a float, but the first element is not a float or an int; &amp;#x27;\n                        f&amp;#x27;markevery={markevery}&amp;#x27;)\n                if ax is None:\n                    raise ValueError(\n                        &amp;quot;markevery is specified relative to the Axes size, but &amp;quot;\n                        &amp;quot;the line does not have a Axes as parent&amp;quot;)\n    \n                # calc cumulative distance along path (in display coords):\n                fin = np.isfinite(verts).all(axis=1)\n                fverts = verts[fin]\n                disp_coords = affine.transform(fverts)\n    \n                delta = np.empty((len(disp_coords), 2))\n                delta[0, :] = 0\n                delta[1:, :] = disp_coords[1:, :] - disp_coords[:-1, :]\n                delta = np.hypot(*delta.T).cumsum()\n                # calc distance between markers along path based on the Axes\n                # bounding box diagonal being a distance of unity:\n                (x0, y0), (x1, y1) = ax.transAxes.transform([[0, 0], [1, 1]])\n                scale = np.hypot(x1 - x0, y1 - y0)\n                marker_delta = np.arange(start * scale, delta[-1], step * scale)\n                # find closest actual data point that is closest to\n                # the theoretical distance along the path:\n                inds = np.abs(delta[np.newaxis, :] - marker_delta[:, np.newaxis])\n                inds = inds.argmin(axis=1)\n                inds = np.unique(inds)\n                # return, we are done here\n                return Path(fverts[inds], _slice_or_none(codes, inds))\n            else:\n                raise ValueError(\n                    f&amp;quot;markevery={markevery!r} is a tuple with len 2, but its &amp;quot;\n                    f&amp;quot;second element is not an int or a float&amp;quot;)\n    \n        elif isinstance(markevery, slice):\n            # mazol tov, it&amp;#x27;s already a slice, just return\n            return Path(verts[markevery], _slice_or_none(codes, markevery))\n    \n        elif np.iterable(markevery):\n            # fancy indexing\n            try:\n                return Path(verts[markevery], _slice_or_none(codes, markevery))\n            except (ValueError, IndexError) as err:\n                raise ValueError(\n                    f&amp;quot;markevery={markevery!r} is iterable but not a valid numpy &amp;quot;\n                    f&amp;quot;fancy index&amp;quot;) from err\n        else:\n&amp;gt;           raise ValueError(f&amp;quot;markevery={markevery!r} is not a recognized value&amp;quot;)\nE           ValueError: markevery=None is not a recognized value\n\nlib/matplotlib/lines.py:227: ValueError\n&#34;}], &#34;generated_tests/test_lines.py::test_mark_every_path[2-x_in1-expected_x_out1]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_mark_every_path[2-x_in1-expected_x_out1]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_mark_every_path[2-x_in1-expected_x_out1]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_mark_every_path[markevery2-x_in2-expected_x_out2]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_mark_every_path[markevery2-x_in2-expected_x_out2]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_mark_every_path[markevery2-x_in2-expected_x_out2]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_mark_every_path[markevery3-x_in3-expected_x_out3]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_mark_every_path[markevery3-x_in3-expected_x_out3]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_mark_every_path[markevery3-x_in3-expected_x_out3]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_mark_every_path[markevery4-x_in4-expected_x_out4]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_mark_every_path[markevery4-x_in4-expected_x_out4]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_mark_every_path[markevery4-x_in4-expected_x_out4]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_mark_every_path[markevery5-x_in5-expected_x_out5]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_mark_every_path[markevery5-x_in5-expected_x_out5]&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_mark_every_path[markevery5-x_in5-expected_x_out5]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_mark_every_path[0.25-x_in6-expected_x_out6]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_mark_every_path[0.25-x_in6-expected_x_out6]&#34;, &#34;duration&#34;: &#34;1 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_mark_every_path[0.25-x_in6-expected_x_out6]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;1 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;markevery = 0.25, x_in = array([ 0.,  1.,  2.,  3.,  4.,  5.,  6.,  7.,  8.,  9., 10.]), expected_x_out = [0.0, 2.0, 5.0, 8.0, 10.0]\nmock_ax = &amp;lt;generated_tests.test_lines.MockAxes object at 0x1086a6410&amp;gt;\n\n    @pytest.mark.parametrize(\n        &amp;quot;markevery, x_in, expected_x_out&amp;quot;,\n        [\n            (None, [0, 1, 2, 3, 4], [0, 1, 2, 3, 4]), # None -&amp;gt; plot all\n            (2, [0, 1, 2, 3, 4], [0, 2, 4]),         # Every 2nd, starting at 0\n            ((1, 2), [0, 1, 2, 3, 4], [1, 3]),       # Every 2nd, starting at 1\n            (slice(1, 4, 2), [0, 1, 2, 3, 4], [1, 3]), # Slice notation\n            ([0, 3, 4], [0, 1, 2, 3, 4], [0, 3, 4]), # List of indices\n            ([True, False, False, True, True], [0, 1, 2, 3, 4], [0, 3, 4]), # Boolean mask\n            # Float cases require mock_ax\n            (0.25, np.linspace(0, 10, 11), [0., 2., 5., 8., 10.]), # Approx every 0.25 * diagonal\n            ((0.1, 0.3), np.linspace(0, 10, 11), [1., 4., 7., 10.]), # Start offset 0.1, step 0.3\n        ]\n    )\n    def test_mark_every_path(markevery, x_in, expected_x_out, mock_ax):\n        y_in = np.zeros_like(x_in)\n        verts = np.column_stack([x_in, y_in])\n        path = Path(verts)\n        affine = IdentityTransform() # Simple transform for testing\n    \n        # Use mock_ax only if needed (float cases)\n        ax = mock_ax if isinstance(markevery, (float, tuple)) and isinstance(markevery[0] if isinstance(markevery, tuple) else markevery, float) else None\n    \n        # Handle cases where ax is required but not provided (should raise error)\n        if isinstance(markevery, (float, tuple)) and isinstance(markevery[0] if isinstance(markevery, tuple) else markevery, float) and ax is None:\n             with pytest.raises(ValueError, match=&amp;quot;markevery is specified relative to the Axes size&amp;quot;):\n                 _mark_every_path(markevery, path, affine, ax)\n             return # Skip rest of test for this case\n    \n        result_path = _mark_every_path(markevery, path, affine, ax)\n&amp;gt;       assert_allclose(result_path.vertices[:, 0], expected_x_out)\nE       AssertionError: \nE       Not equal to tolerance rtol=1e-07, atol=0\nE       \nE       (shapes (11,), (5,) mismatch)\nE        ACTUAL: array([ 0.,  1.,  2.,  3.,  4.,  5.,  6.,  7.,  8.,  9., 10.])\nE        DESIRED: array([ 0.,  2.,  5.,  8., 10.])\n\ngenerated_tests/test_lines.py:312: AssertionError\n&#34;}], &#34;generated_tests/test_lines.py::test_mark_every_path[markevery7-x_in7-expected_x_out7]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_mark_every_path[markevery7-x_in7-expected_x_out7]&#34;, &#34;duration&#34;: &#34;1 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_mark_every_path[markevery7-x_in7-expected_x_out7]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;1 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;markevery = (0.1, 0.3), x_in = array([ 0.,  1.,  2.,  3.,  4.,  5.,  6.,  7.,  8.,  9., 10.]), expected_x_out = [1.0, 4.0, 7.0, 10.0]\nmock_ax = &amp;lt;generated_tests.test_lines.MockAxes object at 0x1097d2290&amp;gt;\n\n    @pytest.mark.parametrize(\n        &amp;quot;markevery, x_in, expected_x_out&amp;quot;,\n        [\n            (None, [0, 1, 2, 3, 4], [0, 1, 2, 3, 4]), # None -&amp;gt; plot all\n            (2, [0, 1, 2, 3, 4], [0, 2, 4]),         # Every 2nd, starting at 0\n            ((1, 2), [0, 1, 2, 3, 4], [1, 3]),       # Every 2nd, starting at 1\n            (slice(1, 4, 2), [0, 1, 2, 3, 4], [1, 3]), # Slice notation\n            ([0, 3, 4], [0, 1, 2, 3, 4], [0, 3, 4]), # List of indices\n            ([True, False, False, True, True], [0, 1, 2, 3, 4], [0, 3, 4]), # Boolean mask\n            # Float cases require mock_ax\n            (0.25, np.linspace(0, 10, 11), [0., 2., 5., 8., 10.]), # Approx every 0.25 * diagonal\n            ((0.1, 0.3), np.linspace(0, 10, 11), [1., 4., 7., 10.]), # Start offset 0.1, step 0.3\n        ]\n    )\n    def test_mark_every_path(markevery, x_in, expected_x_out, mock_ax):\n        y_in = np.zeros_like(x_in)\n        verts = np.column_stack([x_in, y_in])\n        path = Path(verts)\n        affine = IdentityTransform() # Simple transform for testing\n    \n        # Use mock_ax only if needed (float cases)\n        ax = mock_ax if isinstance(markevery, (float, tuple)) and isinstance(markevery[0] if isinstance(markevery, tuple) else markevery, float) else None\n    \n        # Handle cases where ax is required but not provided (should raise error)\n        if isinstance(markevery, (float, tuple)) and isinstance(markevery[0] if isinstance(markevery, tuple) else markevery, float) and ax is None:\n             with pytest.raises(ValueError, match=&amp;quot;markevery is specified relative to the Axes size&amp;quot;):\n                 _mark_every_path(markevery, path, affine, ax)\n             return # Skip rest of test for this case\n    \n        result_path = _mark_every_path(markevery, path, affine, ax)\n&amp;gt;       assert_allclose(result_path.vertices[:, 0], expected_x_out)\nE       AssertionError: \nE       Not equal to tolerance rtol=1e-07, atol=0\nE       \nE       (shapes (11,), (4,) mismatch)\nE        ACTUAL: array([ 0.,  1.,  2.,  3.,  4.,  5.,  6.,  7.,  8.,  9., 10.])\nE        DESIRED: array([ 1.,  4.,  7., 10.])\n\ngenerated_tests/test_lines.py:312: AssertionError\n&#34;}], &#34;generated_tests/test_lines.py::test_mark_every_invalid&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_mark_every_invalid&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_mark_every_invalid&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_contains&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_contains&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_contains&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;def test_contains():\n        x = np.arange(5.)\n        y = x**2\n        line = Line2D(x, y, linestyle=&amp;#x27;-&amp;#x27;, marker=&amp;#x27;o&amp;#x27;, markersize=10, pickradius=5)\n        line.set_transform(IdentityTransform()) # Use identity transform for easy coords\n        # Mock figure and canvas needed for pixel conversion\n        fig = MockFigure()\n        canvas = MockCanvas(fig)\n        line.figure = fig\n    \n        # Point near a vertex (1, 1)\n        mouse_event_vertex = MockMouseEvent(1.1, 1.1, canvas=canvas)\n&amp;gt;       contains, details = line.contains(mouse_event_vertex)\n\ngenerated_tests/test_lines.py:358: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\nlib/matplotlib/lines.py:454: in contains\n    if self._different_canvas(mouseevent):\nlib/matplotlib/artist.py:476: in _different_canvas\n    and (fig := self.get_figure(root=True)) is not None\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = &amp;lt;matplotlib.lines.Line2D object at 0x10970e230&amp;gt;, root = True\n\n    def get_figure(self, root=False):\n        &amp;quot;&amp;quot;&amp;quot;\n        Return the `.Figure` or `.SubFigure` instance the artist belongs to.\n    \n        Parameters\n        ----------\n        root : bool, default=False\n            If False, return the (Sub)Figure this artist is on.  If True,\n            return the root Figure for a nested tree of SubFigures.\n        &amp;quot;&amp;quot;&amp;quot;\n        if root and self._parent_figure is not None:\n&amp;gt;           return self._parent_figure.get_figure(root=True)\nE           AttributeError: &amp;#x27;MockFigure&amp;#x27; object has no attribute &amp;#x27;get_figure&amp;#x27;\n\nlib/matplotlib/artist.py:734: AttributeError\n&#34;}], &#34;generated_tests/test_lines.py::test_axline_init&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_axline_init&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_axline_init&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;def test_axline_init():\n        # Two points\n&amp;gt;       axline1 = AxLine((0, 0), (1, 1), color=&amp;#x27;red&amp;#x27;)\nE       TypeError: AxLine.__init__() missing 1 required positional argument: &amp;#x27;slope&amp;#x27;\n\ngenerated_tests/test_lines.py:409: TypeError\n&#34;}], &#34;generated_tests/test_lines.py::test_segment_hits&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_segment_hits&#34;, &#34;duration&#34;: &#34;0 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_segment_hits&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;0 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}], &#34;generated_tests/test_lines.py::test_drawstyles[png]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_drawstyles[png]&#34;, &#34;duration&#34;: &#34;356 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_drawstyles[png]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;356 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;ext = &amp;#x27;png&amp;#x27;, request = &amp;lt;FixtureRequest for &amp;lt;Function test_drawstyles[png]&amp;gt;&amp;gt;, args = (), kwargs = {}, file_name = &amp;#x27;test_drawstyles[png]&amp;#x27;\nfig_test = &amp;lt;Figure size 1280x960 with 1 Axes&amp;gt;, fig_ref = &amp;lt;Figure size 1280x960 with 1 Axes&amp;gt;, figs = []\ntest_image_path = PosixPath(&amp;#x27;/Users/anne/Documents/Master/CSCI926/Assignment/matplotlib/result_images/test_lines/test_drawstyles[png].png&amp;#x27;)\nref_image_path = PosixPath(&amp;#x27;/Users/anne/Documents/Master/CSCI926/Assignment/matplotlib/result_images/test_lines/test_drawstyles[png]-expected.png&amp;#x27;)\n\n    @pytest.mark.parametrize(&amp;quot;ext&amp;quot;, extensions)\n    def wrapper(*args, ext, request, **kwargs):\n        if &amp;#x27;ext&amp;#x27; in old_sig.parameters:\n            kwargs[&amp;#x27;ext&amp;#x27;] = ext\n        if &amp;#x27;request&amp;#x27; in old_sig.parameters:\n            kwargs[&amp;#x27;request&amp;#x27;] = request\n    \n        file_name = &amp;quot;&amp;quot;.join(c for c in request.node.name\n                            if c in ALLOWED_CHARS)\n        try:\n            fig_test = plt.figure(&amp;quot;test&amp;quot;)\n            fig_ref = plt.figure(&amp;quot;reference&amp;quot;)\n            with _collect_new_figures() as figs:\n                func(*args, fig_test=fig_test, fig_ref=fig_ref, **kwargs)\n            if figs:\n                raise RuntimeError(&amp;#x27;Number of open figures changed during &amp;#x27;\n                                   &amp;#x27;test. Make sure you are plotting to &amp;#x27;\n                                   &amp;#x27;fig_test or fig_ref, or if this is &amp;#x27;\n                                   &amp;#x27;deliberate explicitly close the &amp;#x27;\n                                   &amp;#x27;new figure(s) inside the test.&amp;#x27;)\n            test_image_path = result_dir / (file_name + &amp;quot;.&amp;quot; + ext)\n            ref_image_path = result_dir / (file_name + &amp;quot;-expected.&amp;quot; + ext)\n            fig_test.savefig(test_image_path)\n            fig_ref.savefig(ref_image_path)\n&amp;gt;           _raise_on_image_difference(\n                ref_image_path, test_image_path, tol=tol\n            )\nE           matplotlib.testing.exceptions.ImageComparisonFailure: images not close (RMS 33.528):\nE           \tresult_images/test_lines/test_drawstyles[png].png\nE           \tresult_images/test_lines/test_drawstyles[png]-expected.png\nE           \tresult_images/test_lines/test_drawstyles[png]-failed-diff.png\n\nlib/matplotlib/testing/decorators.py:428: ImageComparisonFailure\n&#34;}], &#34;generated_tests/test_lines.py::test_gapcolor[png]&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Failed&#34;, &#34;testId&#34;: &#34;generated_tests/test_lines.py::test_gapcolor[png]&#34;, &#34;duration&#34;: &#34;72 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Failed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_lines.py::test_gapcolor[png]&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;72 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;ext = &amp;#x27;png&amp;#x27;, request = &amp;lt;FixtureRequest for &amp;lt;Function test_gapcolor[png]&amp;gt;&amp;gt;, args = (), kwargs = {}, file_name = &amp;#x27;test_gapcolor[png]&amp;#x27;\nfig_test = &amp;lt;Figure size 1280x960 with 1 Axes&amp;gt;, fig_ref = &amp;lt;Figure size 1280x960 with 1 Axes&amp;gt;, figs = []\ntest_image_path = PosixPath(&amp;#x27;/Users/anne/Documents/Master/CSCI926/Assignment/matplotlib/result_images/test_lines/test_gapcolor[png].png&amp;#x27;)\nref_image_path = PosixPath(&amp;#x27;/Users/anne/Documents/Master/CSCI926/Assignment/matplotlib/result_images/test_lines/test_gapcolor[png]-expected.png&amp;#x27;)\n\n    @pytest.mark.parametrize(&amp;quot;ext&amp;quot;, extensions)\n    def wrapper(*args, ext, request, **kwargs):\n        if &amp;#x27;ext&amp;#x27; in old_sig.parameters:\n            kwargs[&amp;#x27;ext&amp;#x27;] = ext\n        if &amp;#x27;request&amp;#x27; in old_sig.parameters:\n            kwargs[&amp;#x27;request&amp;#x27;] = request\n    \n        file_name = &amp;quot;&amp;quot;.join(c for c in request.node.name\n                            if c in ALLOWED_CHARS)\n        try:\n            fig_test = plt.figure(&amp;quot;test&amp;quot;)\n            fig_ref = plt.figure(&amp;quot;reference&amp;quot;)\n            with _collect_new_figures() as figs:\n                func(*args, fig_test=fig_test, fig_ref=fig_ref, **kwargs)\n            if figs:\n                raise RuntimeError(&amp;#x27;Number of open figures changed during &amp;#x27;\n                                   &amp;#x27;test. Make sure you are plotting to &amp;#x27;\n                                   &amp;#x27;fig_test or fig_ref, or if this is &amp;#x27;\n                                   &amp;#x27;deliberate explicitly close the &amp;#x27;\n                                   &amp;#x27;new figure(s) inside the test.&amp;#x27;)\n            test_image_path = result_dir / (file_name + &amp;quot;.&amp;quot; + ext)\n            ref_image_path = result_dir / (file_name + &amp;quot;-expected.&amp;quot; + ext)\n            fig_test.savefig(test_image_path)\n            fig_ref.savefig(ref_image_path)\n&amp;gt;           _raise_on_image_difference(\n                ref_image_path, test_image_path, tol=tol\n            )\nE           matplotlib.testing.exceptions.ImageComparisonFailure: images not close (RMS 20.980):\nE           \tresult_images/test_lines/test_gapcolor[png].png\nE           \tresult_images/test_lines/test_gapcolor[png]-expected.png\nE           \tresult_images/test_lines/test_gapcolor[png]-failed-diff.png\n\nlib/matplotlib/testing/decorators.py:428: ImageComparisonFailure\n&#34;}], &#34;generated_tests/test_plots.py::test_plot_regression&#34;: [{&#34;extras&#34;: [], &#34;result&#34;: &#34;Passed&#34;, &#34;testId&#34;: &#34;generated_tests/test_plots.py::test_plot_regression&#34;, &#34;duration&#34;: &#34;9 ms&#34;, &#34;resultsTableRow&#34;: [&#34;&lt;td class=\&#34;col-result\&#34;&gt;Passed&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-testId\&#34;&gt;generated_tests/test_plots.py::test_plot_regression&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-duration\&#34;&gt;9 ms&lt;/td&gt;&#34;, &#34;&lt;td class=\&#34;col-links\&#34;&gt;&lt;/td&gt;&#34;], &#34;log&#34;: &#34;No log output captured.&#34;}]}, &#34;renderCollapsed&#34;: [&#34;passed&#34;], &#34;initialSort&#34;: &#34;result&#34;, &#34;title&#34;: &#34;report.html&#34;}"></div>
+    <script>
+      (function(){function r(e,n,t){function o(i,f){if(!n[i]){if(!e[i]){var c="function"==typeof require&&require;if(!f&&c)return c(i,!0);if(u)return u(i,!0);var a=new Error("Cannot find module '"+i+"'");throw a.code="MODULE_NOT_FOUND",a}var p=n[i]={exports:{}};e[i][0].call(p.exports,function(r){var n=e[i][1][r];return o(n||r)},p,p.exports,r,e,n,t)}return n[i].exports}for(var u="function"==typeof require&&require,i=0;i<t.length;i++)o(t[i]);return o}return r})()({1:[function(require,module,exports){
+const { getCollapsedCategory, setCollapsedIds } = require('./storage.js')
+
+class DataManager {
+    setManager(data) {
+        const collapsedCategories = [...getCollapsedCategory(data.renderCollapsed)]
+        const collapsedIds = []
+        const tests = Object.values(data.tests).flat().map((test, index) => {
+            const collapsed = collapsedCategories.includes(test.result.toLowerCase())
+            const id = `test_${index}`
+            if (collapsed) {
+                collapsedIds.push(id)
+            }
+            return {
+                ...test,
+                id,
+                collapsed,
+            }
+        })
+        const dataBlob = { ...data, tests }
+        this.data = { ...dataBlob }
+        this.renderData = { ...dataBlob }
+        setCollapsedIds(collapsedIds)
+    }
+
+    get allData() {
+        return { ...this.data }
+    }
+
+    resetRender() {
+        this.renderData = { ...this.data }
+    }
+
+    setRender(data) {
+        this.renderData.tests = [...data]
+    }
+
+    toggleCollapsedItem(id) {
+        this.renderData.tests = this.renderData.tests.map((test) =>
+            test.id === id ? { ...test, collapsed: !test.collapsed } : test,
+        )
+    }
+
+    set allCollapsed(collapsed) {
+        this.renderData = { ...this.renderData, tests: [...this.renderData.tests.map((test) => (
+            { ...test, collapsed }
+        ))] }
+    }
+
+    get testSubset() {
+        return [...this.renderData.tests]
+    }
+
+    get environment() {
+        return this.renderData.environment
+    }
+
+    get initialSort() {
+        return this.data.initialSort
+    }
+}
+
+module.exports = {
+    manager: new DataManager(),
+}
+
+},{"./storage.js":8}],2:[function(require,module,exports){
+const mediaViewer = require('./mediaviewer.js')
+const templateEnvRow = document.getElementById('template_environment_row')
+const templateResult = document.getElementById('template_results-table__tbody')
+
+function htmlToElements(html) {
+    const temp = document.createElement('template')
+    temp.innerHTML = html
+    return temp.content.childNodes
+}
+
+const find = (selector, elem) => {
+    if (!elem) {
+        elem = document
+    }
+    return elem.querySelector(selector)
+}
+
+const findAll = (selector, elem) => {
+    if (!elem) {
+        elem = document
+    }
+    return [...elem.querySelectorAll(selector)]
+}
+
+const dom = {
+    getStaticRow: (key, value) => {
+        const envRow = templateEnvRow.content.cloneNode(true)
+        const isObj = typeof value === 'object' && value !== null
+        const values = isObj ? Object.keys(value).map((k) => `${k}: ${value[k]}`) : null
+
+        const valuesElement = htmlToElements(
+            values ? `<ul>${values.map((val) => `<li>${val}</li>`).join('')}<ul>` : `<div>${value}</div>`)[0]
+        const td = findAll('td', envRow)
+        td[0].textContent = key
+        td[1].appendChild(valuesElement)
+
+        return envRow
+    },
+    getResultTBody: ({ testId, id, log, extras, resultsTableRow, tableHtml, result, collapsed }) => {
+        const resultBody = templateResult.content.cloneNode(true)
+        resultBody.querySelector('tbody').classList.add(result.toLowerCase())
+        resultBody.querySelector('tbody').id = testId
+        resultBody.querySelector('.collapsible').dataset.id = id
+
+        resultsTableRow.forEach((html) => {
+            const t = document.createElement('template')
+            t.innerHTML = html
+            resultBody.querySelector('.collapsible').appendChild(t.content)
+        })
+
+        if (log) {
+            // Wrap lines starting with "E" with span.error to color those lines red
+            const wrappedLog = log.replace(/^E.*$/gm, (match) => `<span class="error">${match}</span>`)
+            resultBody.querySelector('.log').innerHTML = wrappedLog
+        } else {
+            resultBody.querySelector('.log').remove()
+        }
+
+        if (collapsed) {
+            resultBody.querySelector('.collapsible > td')?.classList.add('collapsed')
+            resultBody.querySelector('.extras-row').classList.add('hidden')
+        } else {
+            resultBody.querySelector('.collapsible > td')?.classList.remove('collapsed')
+        }
+
+        const media = []
+        extras?.forEach(({ name, format_type, content }) => {
+            if (['image', 'video'].includes(format_type)) {
+                media.push({ path: content, name, format_type })
+            }
+
+            if (format_type === 'html') {
+                resultBody.querySelector('.extraHTML').insertAdjacentHTML('beforeend', `<div>${content}</div>`)
+            }
+        })
+        mediaViewer.setup(resultBody, media)
+
+        // Add custom html from the pytest_html_results_table_html hook
+        tableHtml?.forEach((item) => {
+            resultBody.querySelector('td[class="extra"]').insertAdjacentHTML('beforeend', item)
+        })
+
+        return resultBody
+    },
+}
+
+module.exports = {
+    dom,
+    htmlToElements,
+    find,
+    findAll,
+}
+
+},{"./mediaviewer.js":6}],3:[function(require,module,exports){
+const { manager } = require('./datamanager.js')
+const { doSort } = require('./sort.js')
+const storageModule = require('./storage.js')
+
+const getFilteredSubSet = (filter) =>
+    manager.allData.tests.filter(({ result }) => filter.includes(result.toLowerCase()))
+
+const doInitFilter = () => {
+    const currentFilter = storageModule.getVisible()
+    const filteredSubset = getFilteredSubSet(currentFilter)
+    manager.setRender(filteredSubset)
+}
+
+const doFilter = (type, show) => {
+    if (show) {
+        storageModule.showCategory(type)
+    } else {
+        storageModule.hideCategory(type)
+    }
+
+    const currentFilter = storageModule.getVisible()
+    const filteredSubset = getFilteredSubSet(currentFilter)
+    manager.setRender(filteredSubset)
+
+    const sortColumn = storageModule.getSort()
+    doSort(sortColumn, true)
+}
+
+module.exports = {
+    doFilter,
+    doInitFilter,
+}
+
+},{"./datamanager.js":1,"./sort.js":7,"./storage.js":8}],4:[function(require,module,exports){
+const { redraw, bindEvents, renderStatic } = require('./main.js')
+const { doInitFilter } = require('./filter.js')
+const { doInitSort } = require('./sort.js')
+const { manager } = require('./datamanager.js')
+const data = JSON.parse(document.getElementById('data-container').dataset.jsonblob)
+
+function init() {
+    manager.setManager(data)
+    doInitFilter()
+    doInitSort()
+    renderStatic()
+    redraw()
+    bindEvents()
+}
+
+init()
+
+},{"./datamanager.js":1,"./filter.js":3,"./main.js":5,"./sort.js":7}],5:[function(require,module,exports){
+const { dom, find, findAll } = require('./dom.js')
+const { manager } = require('./datamanager.js')
+const { doSort } = require('./sort.js')
+const { doFilter } = require('./filter.js')
+const {
+    getVisible,
+    getCollapsedIds,
+    setCollapsedIds,
+    getSort,
+    getSortDirection,
+    possibleFilters,
+} = require('./storage.js')
+
+const removeChildren = (node) => {
+    while (node.firstChild) {
+        node.removeChild(node.firstChild)
+    }
+}
+
+const renderStatic = () => {
+    const renderEnvironmentTable = () => {
+        const environment = manager.environment
+        const rows = Object.keys(environment).map((key) => dom.getStaticRow(key, environment[key]))
+        const table = document.getElementById('environment')
+        removeChildren(table)
+        rows.forEach((row) => table.appendChild(row))
+    }
+    renderEnvironmentTable()
+}
+
+const addItemToggleListener = (elem) => {
+    elem.addEventListener('click', ({ target }) => {
+        const id = target.parentElement.dataset.id
+        manager.toggleCollapsedItem(id)
+
+        const collapsedIds = getCollapsedIds()
+        if (collapsedIds.includes(id)) {
+            const updated = collapsedIds.filter((item) => item !== id)
+            setCollapsedIds(updated)
+        } else {
+            collapsedIds.push(id)
+            setCollapsedIds(collapsedIds)
+        }
+        redraw()
+    })
+}
+
+const renderContent = (tests) => {
+    const sortAttr = getSort(manager.initialSort)
+    const sortAsc = JSON.parse(getSortDirection())
+    const rows = tests.map(dom.getResultTBody)
+    const table = document.getElementById('results-table')
+    const tableHeader = document.getElementById('results-table-head')
+
+    const newTable = document.createElement('table')
+    newTable.id = 'results-table'
+
+    // remove all sorting classes and set the relevant
+    findAll('.sortable', tableHeader).forEach((elem) => elem.classList.remove('asc', 'desc'))
+    tableHeader.querySelector(`.sortable[data-column-type="${sortAttr}"]`)?.classList.add(sortAsc ? 'desc' : 'asc')
+    newTable.appendChild(tableHeader)
+
+    if (!rows.length) {
+        const emptyTable = document.getElementById('template_results-table__body--empty').content.cloneNode(true)
+        newTable.appendChild(emptyTable)
+    } else {
+        rows.forEach((row) => {
+            if (!!row) {
+                findAll('.collapsible td:not(.col-links', row).forEach(addItemToggleListener)
+                find('.logexpander', row).addEventListener('click',
+                    (evt) => evt.target.parentNode.classList.toggle('expanded'),
+                )
+                newTable.appendChild(row)
+            }
+        })
+    }
+
+    table.replaceWith(newTable)
+}
+
+const renderDerived = () => {
+    const currentFilter = getVisible()
+    possibleFilters.forEach((result) => {
+        const input = document.querySelector(`input[data-test-result="${result}"]`)
+        input.checked = currentFilter.includes(result)
+    })
+}
+
+const bindEvents = () => {
+    const filterColumn = (evt) => {
+        const { target: element } = evt
+        const { testResult } = element.dataset
+
+        doFilter(testResult, element.checked)
+        const collapsedIds = getCollapsedIds()
+        const updated = manager.renderData.tests.map((test) => {
+            return {
+                ...test,
+                collapsed: collapsedIds.includes(test.id),
+            }
+        })
+        manager.setRender(updated)
+        redraw()
+    }
+
+    const header = document.getElementById('environment-header')
+    header.addEventListener('click', () => {
+        const table = document.getElementById('environment')
+        table.classList.toggle('hidden')
+        header.classList.toggle('collapsed')
+    })
+
+    findAll('input[name="filter_checkbox"]').forEach((elem) => {
+        elem.addEventListener('click', filterColumn)
+    })
+
+    findAll('.sortable').forEach((elem) => {
+        elem.addEventListener('click', (evt) => {
+            const { target: element } = evt
+            const { columnType } = element.dataset
+            doSort(columnType)
+            redraw()
+        })
+    })
+
+    document.getElementById('show_all_details').addEventListener('click', () => {
+        manager.allCollapsed = false
+        setCollapsedIds([])
+        redraw()
+    })
+    document.getElementById('hide_all_details').addEventListener('click', () => {
+        manager.allCollapsed = true
+        const allIds = manager.renderData.tests.map((test) => test.id)
+        setCollapsedIds(allIds)
+        redraw()
+    })
+}
+
+const redraw = () => {
+    const { testSubset } = manager
+
+    renderContent(testSubset)
+    renderDerived()
+}
+
+module.exports = {
+    redraw,
+    bindEvents,
+    renderStatic,
+}
+
+},{"./datamanager.js":1,"./dom.js":2,"./filter.js":3,"./sort.js":7,"./storage.js":8}],6:[function(require,module,exports){
+class MediaViewer {
+    constructor(assets) {
+        this.assets = assets
+        this.index = 0
+    }
+
+    nextActive() {
+        this.index = this.index === this.assets.length - 1 ? 0 : this.index + 1
+        return [this.activeFile, this.index]
+    }
+
+    prevActive() {
+        this.index = this.index === 0 ? this.assets.length - 1 : this.index -1
+        return [this.activeFile, this.index]
+    }
+
+    get currentIndex() {
+        return this.index
+    }
+
+    get activeFile() {
+        return this.assets[this.index]
+    }
+}
+
+
+const setup = (resultBody, assets) => {
+    if (!assets.length) {
+        resultBody.querySelector('.media').classList.add('hidden')
+        return
+    }
+
+    const mediaViewer = new MediaViewer(assets)
+    const container = resultBody.querySelector('.media-container')
+    const leftArrow = resultBody.querySelector('.media-container__nav--left')
+    const rightArrow = resultBody.querySelector('.media-container__nav--right')
+    const mediaName = resultBody.querySelector('.media__name')
+    const counter = resultBody.querySelector('.media__counter')
+    const imageEl = resultBody.querySelector('img')
+    const sourceEl = resultBody.querySelector('source')
+    const videoEl = resultBody.querySelector('video')
+
+    const setImg = (media, index) => {
+        if (media?.format_type === 'image') {
+            imageEl.src = media.path
+
+            imageEl.classList.remove('hidden')
+            videoEl.classList.add('hidden')
+        } else if (media?.format_type === 'video') {
+            sourceEl.src = media.path
+
+            videoEl.classList.remove('hidden')
+            imageEl.classList.add('hidden')
+        }
+
+        mediaName.innerText = media?.name
+        counter.innerText = `${index + 1} / ${assets.length}`
+    }
+    setImg(mediaViewer.activeFile, mediaViewer.currentIndex)
+
+    const moveLeft = () => {
+        const [media, index] = mediaViewer.prevActive()
+        setImg(media, index)
+    }
+    const doRight = () => {
+        const [media, index] = mediaViewer.nextActive()
+        setImg(media, index)
+    }
+    const openImg = () => {
+        window.open(mediaViewer.activeFile.path, '_blank')
+    }
+    if (assets.length === 1) {
+        container.classList.add('media-container--fullscreen')
+    } else {
+        leftArrow.addEventListener('click', moveLeft)
+        rightArrow.addEventListener('click', doRight)
+    }
+    imageEl.addEventListener('click', openImg)
+}
+
+module.exports = {
+    setup,
+}
+
+},{}],7:[function(require,module,exports){
+const { manager } = require('./datamanager.js')
+const storageModule = require('./storage.js')
+
+const genericSort = (list, key, ascending, customOrder) => {
+    let sorted
+    if (customOrder) {
+        sorted = list.sort((a, b) => {
+            const aValue = a.result.toLowerCase()
+            const bValue = b.result.toLowerCase()
+
+            const aIndex = customOrder.findIndex((item) => item.toLowerCase() === aValue)
+            const bIndex = customOrder.findIndex((item) => item.toLowerCase() === bValue)
+
+            // Compare the indices to determine the sort order
+            return aIndex - bIndex
+        })
+    } else {
+        sorted = list.sort((a, b) => a[key] === b[key] ? 0 : a[key] > b[key] ? 1 : -1)
+    }
+
+    if (ascending) {
+        sorted.reverse()
+    }
+    return sorted
+}
+
+const durationSort = (list, ascending) => {
+    const parseDuration = (duration) => {
+        if (duration.includes(':')) {
+            // If it's in the format "HH:mm:ss"
+            const [hours, minutes, seconds] = duration.split(':').map(Number)
+            return (hours * 3600 + minutes * 60 + seconds) * 1000
+        } else {
+            // If it's in the format "nnn ms"
+            return parseInt(duration)
+        }
+    }
+    const sorted = list.sort((a, b) => parseDuration(a['duration']) - parseDuration(b['duration']))
+    if (ascending) {
+        sorted.reverse()
+    }
+    return sorted
+}
+
+const doInitSort = () => {
+    const type = storageModule.getSort(manager.initialSort)
+    const ascending = storageModule.getSortDirection()
+    const list = manager.testSubset
+    const initialOrder = ['Error', 'Failed', 'Rerun', 'XFailed', 'XPassed', 'Skipped', 'Passed']
+
+    storageModule.setSort(type)
+    storageModule.setSortDirection(ascending)
+
+    if (type?.toLowerCase() === 'original') {
+        manager.setRender(list)
+    } else {
+        let sortedList
+        switch (type) {
+        case 'duration':
+            sortedList = durationSort(list, ascending)
+            break
+        case 'result':
+            sortedList = genericSort(list, type, ascending, initialOrder)
+            break
+        default:
+            sortedList = genericSort(list, type, ascending)
+            break
+        }
+        manager.setRender(sortedList)
+    }
+}
+
+const doSort = (type, skipDirection) => {
+    const newSortType = storageModule.getSort(manager.initialSort) !== type
+    const currentAsc = storageModule.getSortDirection()
+    let ascending
+    if (skipDirection) {
+        ascending = currentAsc
+    } else {
+        ascending = newSortType ? false : !currentAsc
+    }
+    storageModule.setSort(type)
+    storageModule.setSortDirection(ascending)
+
+    const list = manager.testSubset
+    const sortedList = type === 'duration' ? durationSort(list, ascending) : genericSort(list, type, ascending)
+    manager.setRender(sortedList)
+}
+
+module.exports = {
+    doInitSort,
+    doSort,
+}
+
+},{"./datamanager.js":1,"./storage.js":8}],8:[function(require,module,exports){
+const possibleFilters = [
+    'passed',
+    'skipped',
+    'failed',
+    'error',
+    'xfailed',
+    'xpassed',
+    'rerun',
+]
+
+const getVisible = () => {
+    const url = new URL(window.location.href)
+    const settings = new URLSearchParams(url.search).get('visible')
+    const lower = (item) => {
+        const lowerItem = item.toLowerCase()
+        if (possibleFilters.includes(lowerItem)) {
+            return lowerItem
+        }
+        return null
+    }
+    return settings === null ?
+        possibleFilters :
+        [...new Set(settings?.split(',').map(lower).filter((item) => item))]
+}
+
+const hideCategory = (categoryToHide) => {
+    const url = new URL(window.location.href)
+    const visibleParams = new URLSearchParams(url.search).get('visible')
+    const currentVisible = visibleParams ? visibleParams.split(',') : [...possibleFilters]
+    const settings = [...new Set(currentVisible)].filter((f) => f !== categoryToHide).join(',')
+
+    url.searchParams.set('visible', settings)
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const showCategory = (categoryToShow) => {
+    if (typeof window === 'undefined') {
+        return
+    }
+    const url = new URL(window.location.href)
+    const currentVisible = new URLSearchParams(url.search).get('visible')?.split(',').filter(Boolean) ||
+        [...possibleFilters]
+    const settings = [...new Set([categoryToShow, ...currentVisible])]
+    const noFilter = possibleFilters.length === settings.length || !settings.length
+
+    noFilter ? url.searchParams.delete('visible') : url.searchParams.set('visible', settings.join(','))
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const getSort = (initialSort) => {
+    const url = new URL(window.location.href)
+    let sort = new URLSearchParams(url.search).get('sort')
+    if (!sort) {
+        sort = initialSort || 'result'
+    }
+    return sort
+}
+
+const setSort = (type) => {
+    const url = new URL(window.location.href)
+    url.searchParams.set('sort', type)
+    window.history.pushState({}, null, unescape(url.href))
+}
+
+const getCollapsedCategory = (renderCollapsed) => {
+    let categories
+    if (typeof window !== 'undefined') {
+        const url = new URL(window.location.href)
+        const collapsedItems = new URLSearchParams(url.search).get('collapsed')
+        switch (true) {
+        case !renderCollapsed && collapsedItems === null:
+            categories = ['passed']
+            break
+        case collapsedItems?.length === 0 || /^["']{2}$/.test(collapsedItems):
+            categories = []
+            break
+        case /^all$/.test(collapsedItems) || collapsedItems === null && /^all$/.test(renderCollapsed):
+            categories = [...possibleFilters]
+            break
+        default:
+            categories = collapsedItems?.split(',').map((item) => item.toLowerCase()) || renderCollapsed
+            break
+        }
+    } else {
+        categories = []
+    }
+    return categories
+}
+
+const getSortDirection = () => JSON.parse(sessionStorage.getItem('sortAsc')) || false
+const setSortDirection = (ascending) => sessionStorage.setItem('sortAsc', ascending)
+
+const getCollapsedIds = () => JSON.parse(sessionStorage.getItem('collapsedIds')) || []
+const setCollapsedIds = (list) => sessionStorage.setItem('collapsedIds', JSON.stringify(list))
+
+module.exports = {
+    getVisible,
+    hideCategory,
+    showCategory,
+    getCollapsedIds,
+    setCollapsedIds,
+    getSort,
+    setSort,
+    getSortDirection,
+    setSortDirection,
+    getCollapsedCategory,
+    possibleFilters,
+}
+
+},{}]},{},[4]);
+    </script>
+  </footer>
+</html>

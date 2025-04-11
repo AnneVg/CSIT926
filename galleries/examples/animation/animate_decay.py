@@ -11,12 +11,12 @@ This example showcases:
 Output generated via `matplotlib.animation.Animation.to_jshtml`.
 """
 
-import itertools
 
 import matplotlib.pyplot as plt
 import numpy as np
 
-import matplotlib.animation as animation
+import matplotlib.animimport itertools
+ation as animation
 
 
 def data_gen():
