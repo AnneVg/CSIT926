@@ -1,0 +1,5 @@
+import matplotlib.pyplot as plt
+fig, ax = plt.subplots()
+ax.set_xlabel("X-axis", fontsize=200)
+fig.savefig("bva_05_font_size_max.png")
+plt.show()
