@@ -1,8 +1,6 @@
 import matplotlib.pyplot as plt
 import numpy as np
 import pytest
-
-# ✅ Step 3: Mark this test for image comparison
 @pytest.mark.mpl_image_compare
 def test_simple_plot():
     # ✅ Step 2: Generate a figure for testing
