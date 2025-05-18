@@ -1,3 +1,22 @@
+
+## Group 11 Notes
+
+- Maksure you fully execute instation steps in documentation (section 2.2 in report).
+- After setup all steps in the documentation in section 2.2 in report. You have to ensure that you are excute test in virtual environment with python 3.10.x to prevent the current python in your machine
+- You can excute all unit test cases at the same time (711 cases) by go to the unit_tests folder and typing "pytest" or follow instructioon in documentation (section 2.2 in report)
+- For all cases in visual UI test, you have to run one by one to ensure there is no error with the conflict. To execute it, you can use the pytest command structure and you need to point to the correct directory.
+    For example: pytest ./generated/visualUI_test/animation/test_decay.py
+
+
+
+
+
+
+
+
+
+
+
 [![PyPi](https://img.shields.io/pypi/v/matplotlib)](https://pypi.org/project/matplotlib/)
 [![Conda](https://img.shields.io/conda/vn/conda-forge/matplotlib)](https://anaconda.org/conda-forge/matplotlib)
 [![Downloads](https://img.shields.io/pypi/dm/matplotlib)](https://pypi.org/project/matplotlib)
@@ -72,3 +91,5 @@ acknowledge this by citing Matplotlib.
 [A ready-made citation
 entry](https://matplotlib.org/stable/users/project/citing.html) is
 available.
+
+
